@@ -12,6 +12,7 @@ To give an example I set it to 0.
 But it could be anything you want like 180 days for example.
 
 <img width="1876" height="975" alt="image" src="https://github.com/user-attachments/assets/c3ae1d8a-10e6-47d2-8f67-66bb245034cc" />
+<img width="1924" height="1204" alt="image" src="https://github.com/user-attachments/assets/d45b9bee-c9a5-4d63-833c-ed07acb6e80d" />
 
 
 ## 📂 Step 1: Server Setup
