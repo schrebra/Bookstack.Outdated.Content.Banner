@@ -7,6 +7,13 @@ This version hosts the confetti engine directly on your BookStack server, ensuri
 
 ---
 
+The image below is a reference to what you specify the number of days is considered outdated.
+To give an example I set it to 0.
+But it could be anything you want like 180 days for example.
+
+<img width="1876" height="975" alt="image" src="https://github.com/user-attachments/assets/c3ae1d8a-10e6-47d2-8f67-66bb245034cc" />
+
+
 ## 📂 Step 1: Server Setup
 
 Before adding the code to BookStack, you must download the library and set the permissions on your server.
